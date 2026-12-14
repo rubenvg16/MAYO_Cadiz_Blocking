@@ -1,0 +1,204 @@
+{
+  "nivel": "N3",
+  "ppu": 100,
+  "origen": "esquina superior izquierda del panorama, píxeles",
+  "fps": 10,
+  "fotogramas": 24,
+  "duracion_s": 2.4,
+  "orden": [
+    "Base",
+    "Agua_y_olas",
+    "Farola",
+    "Lazos"
+  ],
+  "base": [
+    {
+      "archivo": "Base_C01.png",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "archivo": "Base_C02.png",
+      "x": 1920,
+      "y": 0,
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "archivo": "Base_C03.png",
+      "x": 3840,
+      "y": 0,
+      "w": 804,
+      "h": 1080
+    }
+  ],
+  "agua": [
+    {
+      "archivo": "Agua_y_olas_C01.png",
+      "x": 361,
+      "y": 585,
+      "w": 1559,
+      "h": 162,
+      "columnas": 1,
+      "filas": 24
+    },
+    {
+      "archivo": "Agua_y_olas_C02.png",
+      "x": 1920,
+      "y": 585,
+      "w": 1920,
+      "h": 162,
+      "columnas": 1,
+      "filas": 24
+    },
+    {
+      "archivo": "Agua_y_olas_C03.png",
+      "x": 3840,
+      "y": 585,
+      "w": 118,
+      "h": 162,
+      "columnas": 1,
+      "filas": 24
+    }
+  ],
+  "farola": {
+    "archivo": "Farola.png",
+    "w": 96,
+    "h": 246
+  },
+  "lazos": {
+    "archivo": "Lazos_24_fases.png",
+    "w": 234,
+    "h": 167,
+    "columnas": 6,
+    "filas": 4,
+    "pivote_local_px": [
+      23,
+      24
+    ],
+    "orden": "izquierda a derecha, de arriba abajo"
+  },
+  "instancias": [
+    {
+      "n": 1,
+      "farola_xy": [
+        485,
+        511
+      ],
+      "lazos_xy": [
+        510,
+        589
+      ],
+      "nudo_xy": [
+        533,
+        613
+      ],
+      "fase_inicial": 0,
+      "desfase_opcional": 0
+    },
+    {
+      "n": 2,
+      "farola_xy": [
+        1013,
+        511
+      ],
+      "lazos_xy": [
+        1038,
+        589
+      ],
+      "nudo_xy": [
+        1061,
+        613
+      ],
+      "fase_inicial": 0,
+      "desfase_opcional": 3
+    },
+    {
+      "n": 3,
+      "farola_xy": [
+        1541,
+        511
+      ],
+      "lazos_xy": [
+        1566,
+        589
+      ],
+      "nudo_xy": [
+        1589,
+        613
+      ],
+      "fase_inicial": 0,
+      "desfase_opcional": 6
+    },
+    {
+      "n": 4,
+      "farola_xy": [
+        2069,
+        511
+      ],
+      "lazos_xy": [
+        2094,
+        589
+      ],
+      "nudo_xy": [
+        2117,
+        613
+      ],
+      "fase_inicial": 0,
+      "desfase_opcional": 9
+    },
+    {
+      "n": 5,
+      "farola_xy": [
+        2597,
+        511
+      ],
+      "lazos_xy": [
+        2622,
+        589
+      ],
+      "nudo_xy": [
+        2645,
+        613
+      ],
+      "fase_inicial": 0,
+      "desfase_opcional": 12
+    },
+    {
+      "n": 6,
+      "farola_xy": [
+        3125,
+        511
+      ],
+      "lazos_xy": [
+        3150,
+        589
+      ],
+      "nudo_xy": [
+        3173,
+        613
+      ],
+      "fase_inicial": 0,
+      "desfase_opcional": 15
+    },
+    {
+      "n": 7,
+      "farola_xy": [
+        3653,
+        511
+      ],
+      "lazos_xy": [
+        3678,
+        589
+      ],
+      "nudo_xy": [
+        3701,
+        613
+      ],
+      "fase_inicial": 0,
+      "desfase_opcional": 18
+    }
+  ]
+}
