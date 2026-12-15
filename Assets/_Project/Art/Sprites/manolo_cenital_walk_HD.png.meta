@@ -1,0 +1,883 @@
+fileFormatVersion: 2
+guid: eada48ba05e7ff94d97821f2fb289fd9
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_0
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 5640
+        width: 375
+        height: 474
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0824c1d52207bb3409ae00ad576f539b
+      internalID: -102038825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_1
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 5637
+        width: 375
+        height: 486
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 392c4a76b10350d4a84862cef7efa47d
+      internalID: 1751899777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_2
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 5640
+        width: 378
+        height: 474
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19707f9389ae1214bbd26b28100d0c6f
+      internalID: 535646579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_3
+      rect:
+        serializedVersion: 2
+        x: 2493
+        y: 5634
+        width: 378
+        height: 492
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3abf2304d2ad1dc418e9309da7dab3b0
+      internalID: -855907331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_4
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 4845
+        width: 411
+        height: 441
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53679d794e609fb479fd762b271c1c7a
+      internalID: 1062764412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_5
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 4842
+        width: 432
+        height: 453
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09ecd97be67c8b14b85921e08fa7a250
+      internalID: 1967596977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_6
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 4845
+        width: 438
+        height: 435
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d705a0574a252df439040f882fc32c28
+      internalID: -1026701776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_7
+      rect:
+        serializedVersion: 2
+        x: 2544
+        y: 4842
+        width: 432
+        height: 456
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca0946e128e400044a8aa08fc5ad8a51
+      internalID: -48562234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_8
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 4041
+        width: 474
+        height: 375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2744fc2e24fe9d4489a5d0dae028068a
+      internalID: -959484226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_9
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 4041
+        width: 486
+        height: 375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9098e9d591ff37448b5cdf85d936aabc
+      internalID: 1636234217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_10
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 4041
+        width: 474
+        height: 378
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b3d9af7c4ad6954e90e6df6f7985674
+      internalID: 101367806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_11
+      rect:
+        serializedVersion: 2
+        x: 2562
+        y: 4041
+        width: 492
+        height: 378
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fefc5880b769be14a9d12050d6198cc1
+      internalID: -162025833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_12
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 3186
+        width: 441
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c5827dfe97a1e54db5e1f698e5504e4
+      internalID: 450567682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_13
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 3168
+        width: 453
+        height: 432
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74687943369edc24096ef7d024cf83d1
+      internalID: 1498851242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_14
+      rect:
+        serializedVersion: 2
+        x: 1773
+        y: 3159
+        width: 435
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f308a05318d77e498fac553f90de6a7
+      internalID: 1673049826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_15
+      rect:
+        serializedVersion: 2
+        x: 2538
+        y: 3168
+        width: 456
+        height: 432
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53d8a8f9376f468408125dc41d4d05f4
+      internalID: 581237955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_16
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 2334
+        width: 375
+        height: 474
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 473fcfafba6f5b54b947b27a3c7ab2e6
+      internalID: 2056816891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_17
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 2325
+        width: 375
+        height: 486
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59034ba9168c97f4191c22980c52475d
+      internalID: 1533502957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_18
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 2334
+        width: 378
+        height: 474
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8785cbc022626842be76c6837ec4508
+      internalID: 2108871451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_19
+      rect:
+        serializedVersion: 2
+        x: 2505
+        y: 2322
+        width: 378
+        height: 492
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 889f78025cbe866448411487f12535b4
+      internalID: -1557525898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_20
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1626
+        width: 411
+        height: 441
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f30bb287e043a98419b4b64ab42b322c
+      internalID: -1486042717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_21
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1617
+        width: 432
+        height: 453
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1315ebb80f02ae479fccd0b6222d9d8
+      internalID: -1282779135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_22
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 1632
+        width: 438
+        height: 435
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a07139b955f5c14494c662f5a4283e3
+      internalID: 1264756342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_23
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1614
+        width: 432
+        height: 456
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1afbdcdf438ebf14283dba29d4572a1d
+      internalID: -251212842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_24
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 960
+        width: 474
+        height: 375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7ecc10c37ccc1e49b3efad1dead9f3f
+      internalID: 984189320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_25
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 960
+        width: 486
+        height: 375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6f980ece865fda43bd61668b6de8f7a
+      internalID: -2083297970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_26
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 957
+        width: 474
+        height: 378
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b5fdac9798d0184b8476e4b0db9d618
+      internalID: 699660895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_27
+      rect:
+        serializedVersion: 2
+        x: 2322
+        y: 957
+        width: 492
+        height: 378
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9d9af357bab79446a48f432a653cc04
+      internalID: -742950496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_28
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 243
+        width: 441
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d00407bc267b2b74ba7b01600b70e167
+      internalID: -349652444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_29
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 240
+        width: 453
+        height: 432
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdfd352028777ea40b842dca5669d316
+      internalID: -348610644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_30
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 243
+        width: 435
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24ba6d1dffd3b6d4293b598db7add2f3
+      internalID: 710446124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manolo_cenital_walk_HD_31
+      rect:
+        serializedVersion: 2
+        x: 2382
+        y: 240
+        width: 456
+        height: 432
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4011b345083abc84bacc18763da4cc32
+      internalID: 1169683984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      manolo_cenital_walk_HD_0: -102038825
+      manolo_cenital_walk_HD_1: 1751899777
+      manolo_cenital_walk_HD_10: 101367806
+      manolo_cenital_walk_HD_11: -162025833
+      manolo_cenital_walk_HD_12: 450567682
+      manolo_cenital_walk_HD_13: 1498851242
+      manolo_cenital_walk_HD_14: 1673049826
+      manolo_cenital_walk_HD_15: 581237955
+      manolo_cenital_walk_HD_16: 2056816891
+      manolo_cenital_walk_HD_17: 1533502957
+      manolo_cenital_walk_HD_18: 2108871451
+      manolo_cenital_walk_HD_19: -1557525898
+      manolo_cenital_walk_HD_2: 535646579
+      manolo_cenital_walk_HD_20: -1486042717
+      manolo_cenital_walk_HD_21: -1282779135
+      manolo_cenital_walk_HD_22: 1264756342
+      manolo_cenital_walk_HD_23: -251212842
+      manolo_cenital_walk_HD_24: 984189320
+      manolo_cenital_walk_HD_25: -2083297970
+      manolo_cenital_walk_HD_26: 699660895
+      manolo_cenital_walk_HD_27: -742950496
+      manolo_cenital_walk_HD_28: -349652444
+      manolo_cenital_walk_HD_29: -348610644
+      manolo_cenital_walk_HD_3: -855907331
+      manolo_cenital_walk_HD_30: 710446124
+      manolo_cenital_walk_HD_31: 1169683984
+      manolo_cenital_walk_HD_4: 1062764412
+      manolo_cenital_walk_HD_5: 1967596977
+      manolo_cenital_walk_HD_6: -1026701776
+      manolo_cenital_walk_HD_7: -48562234
+      manolo_cenital_walk_HD_8: -959484226
+      manolo_cenital_walk_HD_9: 1636234217
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
