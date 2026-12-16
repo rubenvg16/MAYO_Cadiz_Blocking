@@ -1,11 +1,37 @@
 {
-  "titulo": "El zaguán",
-  "ancho": 38.4,
-  "alto": 21.6,
-  "objetivo": "Recoger las macetas volcadas antes de que el jurado abra la cancela",
-  "amenazas": [
-    "Paloma",
-    "Bandada",
-    "Gato"
-  ]
+  "title": "El vestuario",
+  "size": {"x":38.4,"y":21.6},
+  "entrance": {"x":19.2,"y":1.4},
+  "corridor": 2.6,
+  "viewHeight": 10.8,
+  "speed": 4,
+  "racks": [3.4,9.4,15.4,21.4],
+  "rackCenter": 11,
+  "rackLength": 10,
+  "rackWidth": 1.1,
+  "vanity": {"x":5.5,"y":19.5},
+  "cases": {"x":29.5,"y":5.5},
+  "costumes": {"x":32,"y":12},
+  "papers": [
+    {"x":5,"y":12},
+    {"x":13,"y":8},
+    {"x":24,"y":13},
+    {"x":31,"y":7.8},
+    {"x":35.6,"y":18.6}
+  ],
+  "pickup": 1.1,
+  "members": 5,
+  "spacing": 1.18,
+  "joinRange": 1.05,
+  "patrol": [{"x":25,"y":4},{"x":25,"y":17},{"x":6,"y":17},{"x":6,"y":4}],
+  "sight": 7,
+  "viewAngle": 90,
+  "patrolSpeed": 2.3,
+  "chaseSpeed": 4.5,
+  "noticeSeconds": 0.85,
+  "lostSeconds": 3,
+  "whistleSeconds": 1,
+  "catchRange": 1.1,
+  "listener": {"x":18,"y":12},
+  "hearingPerMember": 0.9
 }
