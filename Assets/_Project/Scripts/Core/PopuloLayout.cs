@@ -1,7 +1,6 @@
 using System;
 using UnityEngine;
 
-// The street artwork uses top-left pivots; its pavement starts at pixel 900.
 [DefaultExecutionOrder(-100)]
 public sealed class PopuloLayout : MonoBehaviour
 {
@@ -28,13 +27,22 @@ public sealed class PopuloLayout : MonoBehaviour
     public Transform[] elements;
     public Transform[] checkpoints;
     public LevelData Data { get; private set; }
+    public bool IsPopulo { get; private set; }
 
     const float Aspect = 16f / 9f;
-    const float StreetHeight = 9f;
+    const float CameraTop = 9f;
+    float streetStartX;
+    float cameraStartX, cameraEndX, streetFactor;
     int width, height;
 
     void Awake()
     {
+        // Keep the authored transforms instead of running the automatic sequence layout.
+        if (street != null)
+        {
+            street.enabled = false;
+            streetStartX = street.transform.position.x;
+        }
         Apply();
         FitScreen();
     }
@@ -43,6 +51,17 @@ public sealed class PopuloLayout : MonoBehaviour
     public void Apply()
     {
         Data = JsonUtility.FromJson<LevelData>(json.text);
+        IsPopulo = gameObject.scene.name == "Nivel_1";
+        if (!IsPopulo)
+        {
+            // Other scenes author their own geometry, camera and spawn point.
+            cameraStartX = view.transform.position.x;
+            var ground = floor.GetComponent<Collider2D>();
+            cameraEndX = Mathf.Max(cameraStartX, ground.bounds.max.x - view.orthographicSize * Aspect);
+            streetFactor = street != null ? 1 - street.parallax : 0;
+            return;
+        }
+
         if (Data.elementos.Length != elements.Length || Data.puntosControl.Length != checkpoints.Length)
             throw new InvalidOperationException("El montaje del Pópulo no coincide con nivel_1.json.");
 
@@ -68,13 +87,10 @@ public sealed class PopuloLayout : MonoBehaviour
 
         view.orthographicSize = Data.alto / 2;
         float half = view.orthographicSize * Aspect;
-        view.transform.position = new Vector3(half, StreetHeight - view.orthographicSize, -10);
-        street.transform.position = Vector3.up * StreetHeight;
-        street.cam = view;
-        street.camaraInicioX = half;
-        // ParallaxSequence stores the fraction that scrolls past the camera.
-        street.parallax = 1 - Data.parallaxZona;
-        street.Colocar();
+        view.transform.position = new Vector3(half, CameraTop - view.orthographicSize, -10);
+        cameraStartX = half;
+        cameraEndX = Data.longitud - half;
+        streetFactor = Data.parallaxZona;
     }
 
     static void SetX(Transform target, float x)
@@ -97,8 +113,10 @@ public sealed class PopuloLayout : MonoBehaviour
     public void Follow(float x)
     {
         if (width != Screen.width || height != Screen.height) FitScreen();
-        float half = street.camaraInicioX;
-        SetX(view.transform, Mathf.Clamp(x, half, Data.longitud - half));
+        float cameraX = Mathf.Clamp(x, cameraStartX, cameraEndX);
+        SetX(view.transform, cameraX);
+        if (street != null)
+            SetX(street.transform, streetStartX + (cameraX - cameraStartX) * streetFactor);
     }
 }
 

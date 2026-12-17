@@ -1,11 +1,92 @@
 {
-  "titulo": "El zaguán",
-  "ancho": 38.4,
-  "alto": 21.6,
-  "objetivo": "Recoger las macetas volcadas antes de que el jurado abra la cancela",
-  "amenazas": [
-    "Paloma",
-    "Bandada",
-    "Gato"
-  ]
+  "title": "El vestuario",
+  "entrance": {"x":19.5,"y":2},
+  "corridor": 3,
+  "speed": 4,
+  "papers": [
+    {"x":5.8,"y":12},
+    {"x":12.5,"y":8},
+    {"x":24,"y":13},
+    {"x":31,"y":8},
+    {"x":35.8,"y":19}
+  ],
+  "pickup": 1.1,
+  "members": 5,
+  "spacing": 1.18,
+  "joinRange": 1.05,
+  "patrol": [{"x":25,"y":5.2},{"x":25,"y":17},{"x":6.4,"y":17},{"x":6.4,"y":5.2}],
+  "sight": 7,
+  "viewAngle": 90,
+  "patrolSpeed": 2.3,
+  "chaseSpeed": 4.5,
+  "noticeSeconds": 0.85,
+  "lostSeconds": 3,
+  "whistleSeconds": 1,
+  "catchRange": 1.1,
+  "listener": {"x":18,"y":12},
+  "hearingPerMember": 0.9,
+
+  "mapa": {
+    "provincia": "Cadiz",
+    "carpetasTiles": ["Assets/_Project/Art/Tiles"],
+    "carpetasObjetos": ["Assets/_Project/Art/Sprites"],
+    "celdas": {"x":39,"y":22},
+    "vista": 10.8,
+    "suelo": "piedra",
+    "zonas": [
+      {"tile":"tarima", "celdas":[{"x":1,"y":1,"w":37,"h":2},{"x":17,"y":3,"w":5,"h":1}]},
+      {"tile":"hidraulica", "celdas":[{"x":1,"y":17,"w":14,"h":4}]},
+      {"tile":"arena_sobre_piedra", "celdas":[{"x":26,"y":3,"w":13,"h":6},{"x":32,"y":9,"w":7,"h":5}]},
+      {"tile":"confeti_sobre_piedra", "celdas":[{"x":32,"y":16,"w":7,"h":6}]}
+    ],
+    "muro": "muro",
+    "muros": [
+      {"x":0,"y":0,"w":39,"h":1},
+      {"x":0,"y":21,"w":39,"h":1},
+      {"x":0,"y":1,"w":1,"h":20},
+      {"x":38,"y":1,"w":1,"h":20},
+      {"x":1,"y":3,"w":16,"h":1},
+      {"x":22,"y":3,"w":16,"h":1}
+    ],
+    "puerta": {"x":17,"y":3,"w":5,"h":1},
+    "decoracion": [
+      {"pieza":"deco_pared_N_1","x":16,"y":20},
+      {"pieza":"deco_pared_N_3","x":21,"y":20},
+      {"pieza":"deco_pared_N_5","x":27,"y":20},
+      {"pieza":"deco_pared_O_2","x":1,"y":8},
+      {"pieza":"deco_pared_O_4","x":1,"y":14},
+      {"pieza":"deco_pared_E_1","x":37,"y":7},
+      {"pieza":"deco_pared_E_6","x":37,"y":13},
+      {"pieza":"deco_pared_S_2","x":9,"y":4},
+      {"pieza":"deco_pared_S_5","x":14,"y":4},
+      {"pieza":"deco_pared_S_3","x":1,"y":1},
+      {"pieza":"deco_pared_S_6","x":37,"y":1}
+    ],
+    "percheros": {"sprite":"perchero", "x":[3.4,9.4,15.4,21.4], "centro":11, "ancho":1.1, "piezas":4},
+    "objetos": [
+      {"sprite":"tocador", "x":3.2, "y":19.9, "ancho":3.6, "orden":1, "solido":true},
+      {"sprite":"tocador", "x":7.2, "y":19.9, "ancho":3.6, "orden":1, "solido":true},
+      {"sprite":"tocador", "x":11.2, "y":19.9, "ancho":3.6, "orden":1, "solido":true},
+      {"sprite":"banco", "x":3.2, "y":18.2, "ancho":2.8, "solido":true},
+      {"sprite":"banco", "x":7.2, "y":18.2, "ancho":2.8, "solido":true},
+      {"sprite":"banco", "x":11.2, "y":18.2, "ancho":2.8, "solido":true},
+      {"sprite":"maletas", "x":29.5, "y":5.6, "ancho":3, "solido":true},
+      {"sprite":"bulto_disfraces", "x":32.2, "y":12, "ancho":3.6, "solido":true},
+      {"sprite":"baul", "x":35.6, "y":9, "ancho":2.2, "giro":90, "solido":true},
+      {"sprite":"caja_atrezo", "x":35.8, "y":5.4, "ancho":1.7, "solido":true},
+      {"sprite":"bombo", "x":27, "y":15.4, "ancho":1.5, "solido":true},
+      {"sprite":"biombo", "x":30.6, "y":18.4, "ancho":0.9, "solido":true},
+      {"sprite":"maniqui", "x":26.6, "y":19.4, "ancho":1.4, "solido":true},
+      {"sprite":"mascaras", "x":17.6, "y":19.6, "ancho":1.8, "solido":false},
+      {"sprite":"guitarra", "x":12.2, "y":16.6, "ancho":1.7, "giro":20, "solido":false},
+      {"sprite":"atril", "x":19.6, "y":17.6, "ancho":1, "solido":true},
+      {"sprite":"caja_tambor", "x":13.2, "y":4.9, "ancho":0.9, "solido":true}
+    ],
+    "arte": {"caja":"bloque_mayo", "disco":"circulo_blocking_mayo", "papel":"hoja_cuple", "ultimoPapel":"papeles_cuple", "bombilla":"bombilla"},
+    "superior": {
+      "vigas": [7.6, 16.6],
+      "bombillaCada": 4,
+      "banderines": {"y":14.4, "desde":23, "tramos":3}
+    }
+  }
 }
