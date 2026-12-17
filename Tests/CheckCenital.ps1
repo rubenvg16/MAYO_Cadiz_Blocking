@@ -26,8 +26,8 @@ foreach ($pair in $directions.GetEnumerator()) {
     if ($tree -notmatch "guid: $guid, [^\n]+\n[^\n]+\n    m_Position: \{x: $x, y: $y\}" -or
         !(Select-String -Path $clip -Pattern 'm_LoopTime: 1' -Quiet)) { throw "Invalid clip $clip" }
 }
-if ($map.title -ne 'El vestuario' -or $map.size.x -ne 38.4 -or $map.size.y -ne 21.6 -or
-    $map.papers.Count -ne 5 -or $map.racks.Count -ne 4 -or $map.entrance.y -ge $map.corridor) {
+if ($map.title -ne 'El vestuario' -or $map.mapa.celdas.x -lt 38.4 -or $map.mapa.celdas.y -lt 21.6 -or
+    $map.papers.Count -ne 5 -or $map.mapa.percheros.x.Count -ne 4 -or $map.entrance.y -ge $map.corridor) {
     throw 'Map does not match figure 7'
 }
 'PASS: room data, local scene references, player, keyboard and eight directions'

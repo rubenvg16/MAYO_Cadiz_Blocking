@@ -1,10 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-/// Capa de parallax que se repite sin fin en X (montañas, primer plano...).
-/// parallax: 0 = quieta en el fondo · 0,15 = muy lejos · 1 = se mueve con el escenario · >1 = primer plano.
-/// derivaPropia mueve la capa sola aunque la cámara esté quieta (nubes).
-/// Los hijos forman UN ciclo (un sprite, o varios seguidos). El script crea las copias necesarias.
 public class ParallaxLoop : MonoBehaviour
 {
     [Range(0f, 2f)] public float parallax = 0.15f;
