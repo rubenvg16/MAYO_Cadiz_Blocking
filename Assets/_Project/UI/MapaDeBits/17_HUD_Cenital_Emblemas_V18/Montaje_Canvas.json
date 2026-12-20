@@ -1,0 +1,220 @@
+{
+  "version": "V18",
+  "minijuego": "Chirigota",
+  "modo": "cenital",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "origen": "superior_izquierdo",
+  "color_provincia": "#8AC1DF",
+  "referencia_visual": "Escenarios_GPT/Fuentes/Recursos_por_provincia/Cadiz/Cenital_V10/Control_calidad/Montaje.jpg",
+  "referencias_gdd": [
+    "CAD-RF-49",
+    "CAD-RF-51",
+    "CAD-RF-52"
+  ],
+  "elementos": [
+    {
+      "id": "panel_objetivo",
+      "archivo": "Sprites/panel_objetivo.png",
+      "rect": [
+        36,
+        27,
+        774,
+        134
+      ],
+      "raycastTarget": false
+    },
+    {
+      "id": "emblema",
+      "archivo": "Sprites/emblema.png",
+      "rect": [
+        51,
+        41,
+        101,
+        101
+      ],
+      "raycastTarget": false
+    },
+    {
+      "id": "acento",
+      "archivo": "Sprites/acento.png",
+      "rect": [
+        174,
+        54,
+        95,
+        4
+      ],
+      "raycastTarget": false
+    },
+    {
+      "id": "etiqueta_objetivo",
+      "texto": "Objetivo",
+      "rect": [
+        174,
+        65,
+        560,
+        30
+      ],
+      "fuente": "Bangers.ttf",
+      "tamano": 26,
+      "color": "#fff0ce",
+      "raycastTarget": false
+    },
+    {
+      "id": "objetivo",
+      "texto": "Recoge los papeles del cuplé",
+      "rect": [
+        174,
+        101,
+        599,
+        35
+      ],
+      "fuente": "SourceSansPro-Regular.ttf",
+      "tamano": 27,
+      "color": "#fff0ce",
+      "raycastTarget": false,
+      "dato": "fase_cuple",
+      "ejemplos": [
+        "Recoge los papeles del cuplé",
+        "Recoge los papeles del cuplé"
+      ]
+    },
+    {
+      "id": "panel_indicador_1",
+      "archivo": "Sprites/panel_indicador_1.png",
+      "rect": [
+        1131,
+        27,
+        305,
+        134
+      ],
+      "raycastTarget": false
+    },
+    {
+      "id": "icono_hoja_cuple",
+      "archivo": "Sprites/hoja_cuple.png",
+      "rect": [
+        1153,
+        66,
+        51,
+        56
+      ],
+      "raycastTarget": false,
+      "preserveAspect": true
+    },
+    {
+      "id": "etiqueta_papeles_recogidos",
+      "texto": "Papeles recogidos",
+      "rect": [
+        1220,
+        58,
+        197,
+        28
+      ],
+      "fuente": "SourceSansPro-Regular.ttf",
+      "tamano": 23,
+      "color": "#fff0ce",
+      "raycastTarget": false
+    },
+    {
+      "id": "valor_papeles_recogidos",
+      "texto": "0",
+      "rect": [
+        1220,
+        91,
+        197,
+        38
+      ],
+      "fuente": "Bangers.ttf",
+      "tamano": 31,
+      "color": "#fff0ce",
+      "raycastTarget": false,
+      "dato": "papeles_recogidos",
+      "ejemplos": [
+        "0",
+        "2"
+      ]
+    },
+    {
+      "id": "panel_indicador_2",
+      "archivo": "Sprites/panel_indicador_2.png",
+      "rect": [
+        1451,
+        27,
+        305,
+        134
+      ],
+      "raycastTarget": false
+    },
+    {
+      "id": "icono_plumero",
+      "archivo": "Sprites/plumero.png",
+      "rect": [
+        1473,
+        66,
+        51,
+        56
+      ],
+      "raycastTarget": false,
+      "preserveAspect": true
+    },
+    {
+      "id": "etiqueta_miembros_en_fila",
+      "texto": "En la fila",
+      "rect": [
+        1540,
+        58,
+        197,
+        28
+      ],
+      "fuente": "SourceSansPro-Regular.ttf",
+      "tamano": 23,
+      "color": "#fff0ce",
+      "raycastTarget": false
+    },
+    {
+      "id": "valor_miembros_en_fila",
+      "texto": "3",
+      "rect": [
+        1540,
+        91,
+        197,
+        38
+      ],
+      "fuente": "Bangers.ttf",
+      "tamano": 31,
+      "color": "#fff0ce",
+      "raycastTarget": false,
+      "dato": "miembros_en_fila",
+      "ejemplos": [
+        "3",
+        "2"
+      ]
+    },
+    {
+      "id": "pausa",
+      "archivo": "Sprites/pausa_normal.png",
+      "rect": [
+        1768,
+        24,
+        144,
+        144
+      ],
+      "raycastTarget": true,
+      "estados": {
+        "normal": "Sprites/pausa_normal.png",
+        "seleccionado": "Sprites/pausa_seleccionado.png",
+        "pulsado": "Sprites/pausa_pulsado.png",
+        "desactivado": "Sprites/pausa_desactivado.png"
+      },
+      "accion": "pausa",
+      "estado_ejemplo": "normal"
+    }
+  ],
+  "vistas": [
+    "Vistas/01_Inicio.jpg",
+    "Vistas/02_En_curso.jpg"
+  ]
+}

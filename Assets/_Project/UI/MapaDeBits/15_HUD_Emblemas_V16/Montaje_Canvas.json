@@ -1,0 +1,454 @@
+{
+  "version": "V16",
+  "minijuego": "Chirigota",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "origen": "superior_izquierdo",
+  "color_provincia": "#8AC1DF",
+  "elementos": [
+    {
+      "id": "identidad",
+      "archivo": "Sprites/identidad.png",
+      "rect": [
+        36,
+        27,
+        415,
+        138
+      ],
+      "raycastTarget": false
+    },
+    {
+      "id": "emblema",
+      "archivo": "Sprites/emblema.png",
+      "rect": [
+        49,
+        39,
+        109,
+        109
+      ],
+      "raycastTarget": false
+    },
+    {
+      "id": "provincia",
+      "texto": "CÁDIZ",
+      "rect": [
+        174,
+        48,
+        255,
+        24
+      ],
+      "fuente": "SourceSansPro-Regular.ttf",
+      "tamano": 22,
+      "color": "#fff0ce",
+      "raycastTarget": false
+    },
+    {
+      "id": "minijuego",
+      "texto": "Chirigota",
+      "rect": [
+        173,
+        73,
+        255,
+        48
+      ],
+      "fuente": "Bangers.ttf",
+      "tamano": 40,
+      "color": "#fff0ce",
+      "raycastTarget": false
+    },
+    {
+      "id": "nivel",
+      "texto": "Etapa 2/5",
+      "rect": [
+        174,
+        123,
+        90,
+        24
+      ],
+      "fuente": "SourceSansPro-Regular.ttf",
+      "tamano": 20,
+      "color": "#fff0ce",
+      "raycastTarget": false,
+      "dato": "etapa_actual"
+    },
+    {
+      "id": "etapa_progreso_pista",
+      "archivo": "Sprites/etapa_progreso_pista.png",
+      "rect": [
+        272,
+        124,
+        152,
+        15
+      ],
+      "raycastTarget": false
+    },
+    {
+      "id": "etapa_progreso",
+      "archivo": "Sprites/etapa_progreso_relleno.png",
+      "rect": [
+        275,
+        127,
+        146,
+        9
+      ],
+      "raycastTarget": false,
+      "tipoImage": "Filled/Horizontal",
+      "fillAmount": 0.4,
+      "dato": "progreso_etapa_normalizado"
+    },
+    {
+      "id": "panel_estado",
+      "archivo": "Sprites/panel_estado.png",
+      "rect": [
+        465,
+        27,
+        303,
+        138
+      ],
+      "raycastTarget": false
+    },
+    {
+      "id": "estado_label",
+      "texto": "Voz",
+      "rect": [
+        485,
+        59,
+        200,
+        30
+      ],
+      "fuente": "SourceSansPro-Regular.ttf",
+      "tamano": 24,
+      "color": "#fff0ce",
+      "raycastTarget": false
+    },
+    {
+      "id": "estado_valor",
+      "texto": "2/3",
+      "rect": [
+        484,
+        91,
+        60,
+        42
+      ],
+      "fuente": "Bangers.ttf",
+      "tamano": 34,
+      "color": "#fff0ce",
+      "raycastTarget": false,
+      "dato": "estado_actual"
+    },
+    {
+      "id": "estado_1",
+      "archivo": "Sprites/nota_clara.png",
+      "rect": [
+        555,
+        70,
+        53,
+        56
+      ],
+      "raycastTarget": false,
+      "variantes_estado": [
+        "Sprites/nota_clara.png",
+        "Sprites/nota_tomada.png",
+        "Sprites/nota_ronca.png"
+      ],
+      "dato": "estado[0]",
+      "preserveAspect": true
+    },
+    {
+      "id": "estado_2",
+      "archivo": "Sprites/nota_clara.png",
+      "rect": [
+        614,
+        70,
+        53,
+        56
+      ],
+      "raycastTarget": false,
+      "variantes_estado": [
+        "Sprites/nota_clara.png",
+        "Sprites/nota_tomada.png",
+        "Sprites/nota_ronca.png"
+      ],
+      "dato": "estado[1]",
+      "preserveAspect": true
+    },
+    {
+      "id": "estado_3",
+      "archivo": "Sprites/nota_tomada.png",
+      "rect": [
+        673,
+        70,
+        53,
+        56
+      ],
+      "raycastTarget": false,
+      "variantes_estado": [
+        "Sprites/nota_clara.png",
+        "Sprites/nota_tomada.png",
+        "Sprites/nota_ronca.png"
+      ],
+      "dato": "estado[2]",
+      "preserveAspect": true
+    },
+    {
+      "id": "contador_plumero",
+      "archivo": "Sprites/contador_plumero.png",
+      "rect": [
+        972,
+        27,
+        254,
+        138
+      ],
+      "raycastTarget": false
+    },
+    {
+      "id": "icono_plumero",
+      "archivo": "Sprites/plumero.png",
+      "rect": [
+        987,
+        58,
+        65,
+        65
+      ],
+      "raycastTarget": false,
+      "preserveAspect": true
+    },
+    {
+      "id": "etiqueta_plumero",
+      "texto": "Fila · mín. 3",
+      "rect": [
+        1059,
+        55,
+        157,
+        30
+      ],
+      "fuente": "SourceSansPro-Regular.ttf",
+      "tamano": 22,
+      "color": "#fff0ce",
+      "raycastTarget": false
+    },
+    {
+      "id": "valor_plumero",
+      "texto": "3/5",
+      "rect": [
+        1059,
+        85,
+        157,
+        46
+      ],
+      "fuente": "Bangers.ttf",
+      "tamano": 38,
+      "color": "#fff0ce",
+      "raycastTarget": false,
+      "dato": "contadores.plumero"
+    },
+    {
+      "id": "contador_hoja_cuple",
+      "archivo": "Sprites/contador_hoja_cuple.png",
+      "rect": [
+        1238,
+        27,
+        254,
+        138
+      ],
+      "raycastTarget": false
+    },
+    {
+      "id": "icono_hoja_cuple",
+      "archivo": "Sprites/hoja_cuple.png",
+      "rect": [
+        1253,
+        58,
+        65,
+        65
+      ],
+      "raycastTarget": false,
+      "preserveAspect": true
+    },
+    {
+      "id": "etiqueta_hoja_cuple",
+      "texto": "Cuplé",
+      "rect": [
+        1325,
+        55,
+        157,
+        30
+      ],
+      "fuente": "SourceSansPro-Regular.ttf",
+      "tamano": 22,
+      "color": "#fff0ce",
+      "raycastTarget": false
+    },
+    {
+      "id": "valor_hoja_cuple",
+      "texto": "2/5",
+      "rect": [
+        1325,
+        85,
+        157,
+        46
+      ],
+      "fuente": "Bangers.ttf",
+      "tamano": 38,
+      "color": "#fff0ce",
+      "raycastTarget": false,
+      "dato": "contadores.hoja_cuple"
+    },
+    {
+      "id": "contador_reloj_del_pase",
+      "archivo": "Sprites/contador_reloj_del_pase.png",
+      "rect": [
+        1504,
+        27,
+        254,
+        138
+      ],
+      "raycastTarget": false
+    },
+    {
+      "id": "icono_reloj_del_pase",
+      "archivo": "Sprites/reloj_del_pase.png",
+      "rect": [
+        1519,
+        58,
+        65,
+        65
+      ],
+      "raycastTarget": false,
+      "preserveAspect": true
+    },
+    {
+      "id": "etiqueta_reloj_del_pase",
+      "texto": "Pase",
+      "rect": [
+        1591,
+        55,
+        157,
+        30
+      ],
+      "fuente": "SourceSansPro-Regular.ttf",
+      "tamano": 22,
+      "color": "#fff0ce",
+      "raycastTarget": false
+    },
+    {
+      "id": "valor_reloj_del_pase",
+      "texto": "01:25",
+      "rect": [
+        1591,
+        85,
+        157,
+        46
+      ],
+      "fuente": "Bangers.ttf",
+      "tamano": 38,
+      "color": "#fff0ce",
+      "raycastTarget": false,
+      "dato": "contadores.reloj_del_pase"
+    },
+    {
+      "id": "pausa",
+      "rect": [
+        1768,
+        20,
+        144,
+        144
+      ],
+      "estados": {
+        "normal": "Sprites/pausa_normal.png",
+        "seleccionado": "Sprites/pausa_seleccionado.png",
+        "pulsado": "Sprites/pausa_pulsado.png",
+        "desactivado": "Sprites/pausa_desactivado.png"
+      },
+      "archivo": "Sprites/pausa_normal.png",
+      "grupo": "siempre",
+      "accion": "pausa",
+      "estado_ejemplo": "normal",
+      "raycastTarget": true
+    },
+    {
+      "id": "control_joystick_base",
+      "archivo": "Sprites/control_joystick_base.png",
+      "rect": [
+        54,
+        804,
+        218,
+        218
+      ],
+      "raycastTarget": false,
+      "grupo": "tactil"
+    },
+    {
+      "id": "control_joystick_mando",
+      "archivo": "Sprites/control_joystick_mando.png",
+      "rect": [
+        111,
+        863,
+        102,
+        102
+      ],
+      "raycastTarget": false,
+      "grupo": "tactil"
+    },
+    {
+      "id": "tactil_0",
+      "rect": [
+        1368,
+        862,
+        144,
+        144
+      ],
+      "estados": {
+        "normal": "Sprites/tactil_0_normal.png",
+        "seleccionado": "Sprites/tactil_0_seleccionado.png",
+        "pulsado": "Sprites/tactil_0_pulsado.png",
+        "desactivado": "Sprites/tactil_0_desactivado.png"
+      },
+      "etiqueta": "Saltar",
+      "punto_etiqueta": [
+        1440,
+        931
+      ],
+      "tamano_etiqueta": 27,
+      "fuente_etiqueta": "SourceSansPro-Bold.ttf",
+      "archivo": "Sprites/tactil_0_normal.png",
+      "grupo": "tactil",
+      "accion": "Saltar",
+      "estado_ejemplo": "normal",
+      "raycastTarget": true
+    },
+    {
+      "id": "tactil_1",
+      "rect": [
+        1533,
+        823,
+        144,
+        144
+      ],
+      "estados": {
+        "normal": "Sprites/tactil_1_normal.png",
+        "seleccionado": "Sprites/tactil_1_seleccionado.png",
+        "pulsado": "Sprites/tactil_1_pulsado.png",
+        "desactivado": "Sprites/tactil_1_desactivado.png"
+      },
+      "etiqueta": "Cantar",
+      "punto_etiqueta": [
+        1605,
+        891
+      ],
+      "tamano_etiqueta": 27,
+      "fuente_etiqueta": "SourceSansPro-Bold.ttf",
+      "archivo": "Sprites/tactil_1_normal.png",
+      "grupo": "tactil",
+      "accion": "Cantar",
+      "estado_ejemplo": "normal",
+      "raycastTarget": true
+    }
+  ],
+  "vistas": [
+    "Vistas/HUD_Mando.jpg",
+    "Vistas/HUD_Tactil.jpg"
+  ]
+}

@@ -88,6 +88,7 @@ public sealed class MayoPrototipo : MonoBehaviour
         else
         {
             if (nivel <= 5) ultimo = nivel;
+            if (nivel <= 5) PlayerPrefs.SetString(MenuPrincipal.ClaveUltimoNivel, "Nivel_" + nivel);
             Hud();
             AsegurarPuertaDeRegreso();
             DarEspacioAlUmbral();
@@ -172,7 +173,6 @@ public sealed class MayoPrototipo : MonoBehaviour
         raiz.Clear();
         var barra = new VisualElement();
         barra.AddToClassList("hud");
-        raiz.Add(barra);
         var rotulo = new Label(nivel == 6 ? titulo : $"Nivel {nivel} · {titulo}");
         rotulo.AddToClassList("nivel-actual");
         barra.Add(rotulo);
@@ -230,11 +230,7 @@ public sealed class MayoPrototipo : MonoBehaviour
             return;
         }
         if (nivel == 0 || abriendoPuerta || finCenital) return;
-        if (pausa.WasPressedThisFrame())
-        {
-            if (pausado) Continuar(); else MostrarPausa();
-        }
-        if (pausado) return;
+        if (Time.timeScale == 0) return;
         movimiento = mover.ReadValue<Vector2>();
         salto |= saltar.WasPressedThisFrame();
         estadoUi.text = TextoContador();

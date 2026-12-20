@@ -1,0 +1,1906 @@
+{
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "rectangulo": [
+    "x desde izquierda",
+    "y desde arriba",
+    "ancho",
+    "alto"
+  ],
+  "orden": "El fondo va debajo y los elementos se montan por orden de aparición.",
+  "proyectos": [
+    {
+      "id": "02_cadiz",
+      "provincia": "Cádiz",
+      "juego": "Chirigota",
+      "color_progreso": "#8AC1DF",
+      "capas_hud": [
+        "Escenarios_GPT/PNG_por_nivel/Cádiz/N1/01_Cielo_y_astros/Variantes_v42/CAD-FO-01_Cielo_V42.png",
+        "Escenarios_GPT/PNG_por_nivel/Cádiz/N1/03_Fondo_lejano/Variantes_v20/CAD-FO-04_Casco_antiguo_T01_V20.png",
+        "Escenarios_GPT/PNG_por_nivel/Cádiz/N1/04_Fondo_de_zona/Variantes_v34/CAD-FO-06_N1_V34_F01_C01.png"
+      ],
+      "pantallas": [
+        {
+          "pantalla": "HUD",
+          "fondo": "Fondos/02_cadiz/nivel.jpg",
+          "elementos": [
+            {
+              "id": "panel_estado",
+              "archivo": "Sprites/02_cadiz/HUD/panel_estado.png",
+              "rect": [
+                38,
+                29,
+                294,
+                100
+              ]
+            },
+            {
+              "id": "estado_label",
+              "texto": "Voz",
+              "punto": [
+                60,
+                53
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 26,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "estado_1",
+              "archivo": "Sprites/02_cadiz/Iconos/nota_clara.png",
+              "rect": [
+                142,
+                56,
+                49,
+                49
+              ],
+              "dato": "estado[0]",
+              "variantes_estado": [
+                "Sprites/02_cadiz/Iconos/nota_clara.png",
+                "Sprites/02_cadiz/Iconos/nota_tomada.png",
+                "Sprites/02_cadiz/Iconos/nota_ronca.png"
+              ]
+            },
+            {
+              "id": "estado_2",
+              "archivo": "Sprites/02_cadiz/Iconos/nota_clara.png",
+              "rect": [
+                201,
+                56,
+                49,
+                49
+              ],
+              "dato": "estado[1]",
+              "variantes_estado": [
+                "Sprites/02_cadiz/Iconos/nota_clara.png",
+                "Sprites/02_cadiz/Iconos/nota_tomada.png",
+                "Sprites/02_cadiz/Iconos/nota_ronca.png"
+              ]
+            },
+            {
+              "id": "estado_3",
+              "archivo": "Sprites/02_cadiz/Iconos/nota_tomada.png",
+              "rect": [
+                260,
+                56,
+                49,
+                49
+              ],
+              "dato": "estado[2]",
+              "variantes_estado": [
+                "Sprites/02_cadiz/Iconos/nota_clara.png",
+                "Sprites/02_cadiz/Iconos/nota_tomada.png",
+                "Sprites/02_cadiz/Iconos/nota_ronca.png"
+              ]
+            },
+            {
+              "id": "estado_valor",
+              "texto": "2/3",
+              "punto": [
+                60,
+                84
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 23,
+              "color": "#fff0ce",
+              "dato": "estado_actual"
+            },
+            {
+              "id": "panel_progreso",
+              "archivo": "Sprites/02_cadiz/HUD/panel_progreso.png",
+              "rect": [
+                350,
+                29,
+                244,
+                100
+              ]
+            },
+            {
+              "id": "nivel",
+              "texto": "Etapa 2 / 5",
+              "punto": [
+                371,
+                52
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 29,
+              "color": "#fff0ce",
+              "dato": "etapa_actual"
+            },
+            {
+              "id": "progreso_pista",
+              "archivo": "Sprites/02_cadiz/Progreso/pista.png",
+              "rect": [
+                372,
+                96,
+                199,
+                13
+              ]
+            },
+            {
+              "id": "progreso_relleno",
+              "archivo": "Sprites/02_cadiz/Progreso/relleno.png",
+              "rect": [
+                372,
+                96,
+                199,
+                13
+              ],
+              "fillAmount": 0.4,
+              "tipoImage": "Filled/Horizontal"
+            },
+            {
+              "id": "contador_1",
+              "archivo": "Sprites/02_cadiz/HUD/contador_1.png",
+              "rect": [
+                1022,
+                29,
+                238,
+                100
+              ]
+            },
+            {
+              "id": "contador_1_icono",
+              "archivo": "Sprites/02_cadiz/Iconos/plumero.png",
+              "rect": [
+                1038,
+                53,
+                54,
+                54
+              ],
+              "dato": null
+            },
+            {
+              "id": "contador_1_nombre",
+              "texto": "Fila · mín. 3",
+              "punto": [
+                1098,
+                53
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 22,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "contador_1_valor",
+              "texto": "3/5",
+              "punto": [
+                1098,
+                79
+              ],
+              "alineacion": "lt",
+              "fuente": "Bangers.ttf",
+              "tamano": 34,
+              "color": "#fff0ce",
+              "dato": "contadores.plumero"
+            },
+            {
+              "id": "contador_2",
+              "archivo": "Sprites/02_cadiz/HUD/contador_2.png",
+              "rect": [
+                1274,
+                29,
+                238,
+                100
+              ]
+            },
+            {
+              "id": "contador_2_icono",
+              "archivo": "Sprites/02_cadiz/Iconos/hoja_cuple.png",
+              "rect": [
+                1290,
+                53,
+                54,
+                54
+              ],
+              "dato": null
+            },
+            {
+              "id": "contador_2_nombre",
+              "texto": "Cuplé",
+              "punto": [
+                1350,
+                53
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 22,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "contador_2_valor",
+              "texto": "2/5",
+              "punto": [
+                1350,
+                79
+              ],
+              "alineacion": "lt",
+              "fuente": "Bangers.ttf",
+              "tamano": 34,
+              "color": "#fff0ce",
+              "dato": "contadores.hoja_cuple"
+            },
+            {
+              "id": "contador_3",
+              "archivo": "Sprites/02_cadiz/HUD/contador_3.png",
+              "rect": [
+                1526,
+                29,
+                238,
+                100
+              ]
+            },
+            {
+              "id": "contador_3_icono",
+              "archivo": "Sprites/02_cadiz/Iconos/reloj_del_pase.png",
+              "rect": [
+                1542,
+                53,
+                54,
+                54
+              ],
+              "dato": null
+            },
+            {
+              "id": "contador_3_nombre",
+              "texto": "Pase",
+              "punto": [
+                1602,
+                53
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 22,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "contador_3_valor",
+              "texto": "01:25",
+              "punto": [
+                1602,
+                79
+              ],
+              "alineacion": "lt",
+              "fuente": "Bangers.ttf",
+              "tamano": 34,
+              "color": "#fff0ce",
+              "dato": "contadores.reloj_del_pase"
+            },
+            {
+              "id": "pausa",
+              "archivo": "Sprites/02_cadiz/Botones/pausa_normal.png",
+              "rect": [
+                1791,
+                32,
+                91,
+                91
+              ],
+              "accion": "pausa",
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/pausa_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/pausa_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/pausa_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/pausa_desactivado.png"
+              }
+            },
+            {
+              "id": "joystick_base",
+              "archivo": "Sprites/Comun/control_joystick_base.png",
+              "rect": [
+                54,
+                804,
+                218,
+                218
+              ],
+              "grupo": "tactil"
+            },
+            {
+              "id": "joystick_mando",
+              "archivo": "Sprites/Comun/control_joystick_mando.png",
+              "rect": [
+                111,
+                863,
+                102,
+                102
+              ],
+              "grupo": "tactil"
+            },
+            {
+              "id": "tactil_0",
+              "archivo": "Sprites/02_cadiz/Botones/tactil_normal.png",
+              "rect": [
+                1450,
+                877,
+                118,
+                118
+              ],
+              "grupo": "tactil",
+              "accion": "Saltar",
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/tactil_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/tactil_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/tactil_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/tactil_desactivado.png"
+              }
+            },
+            {
+              "id": "tactil_0_texto",
+              "texto": "SALTAR",
+              "punto": [
+                1509,
+                934
+              ],
+              "alineacion": "mm",
+              "fuente": "Bangers.ttf",
+              "tamano": 25,
+              "color": "#281d1a",
+              "dato": null,
+              "grupo": "tactil"
+            },
+            {
+              "id": "tactil_1",
+              "archivo": "Sprites/02_cadiz/Botones/tactil_normal.png",
+              "rect": [
+                1597,
+                843,
+                118,
+                118
+              ],
+              "grupo": "tactil",
+              "accion": "Cantar",
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/tactil_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/tactil_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/tactil_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/tactil_desactivado.png"
+              }
+            },
+            {
+              "id": "tactil_1_texto",
+              "texto": "CANTAR",
+              "punto": [
+                1656,
+                900
+              ],
+              "alineacion": "mm",
+              "fuente": "Bangers.ttf",
+              "tamano": 25,
+              "color": "#281d1a",
+              "dato": null,
+              "grupo": "tactil"
+            }
+          ]
+        },
+        {
+          "pantalla": "Victoria",
+          "fondo": "Fondos/02_cadiz/victoria.jpg",
+          "elementos": [
+            {
+              "id": "velo",
+              "archivo": "Sprites/Comun/velo_resultado.png",
+              "rect": [
+                0,
+                0,
+                1920,
+                1080
+              ]
+            },
+            {
+              "id": "panel_resultado",
+              "archivo": "Sprites/02_cadiz/Victoria/panel_resultado.png",
+              "rect": [
+                54,
+                49,
+                548,
+                816
+              ]
+            },
+            {
+              "id": "juego",
+              "texto": "CHIRIGOTA",
+              "punto": [
+                92,
+                92
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 34,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "titulo",
+              "texto": "VICTORIA",
+              "punto": [
+                89,
+                145
+              ],
+              "alineacion": "lt",
+              "fuente": "Bangers.ttf",
+              "tamano": 112,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "separadores_resultado",
+              "archivo": "Sprites/02_cadiz/Victoria/separadores_resultado.png",
+              "rect": [
+                92,
+                277,
+                472,
+                199
+              ]
+            },
+            {
+              "id": "resumen_1_label",
+              "texto": "Componentes",
+              "punto": [
+                92,
+                310
+              ],
+              "alineacion": "lm",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 33,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "resumen_1_valor",
+              "texto": "5/5",
+              "punto": [
+                509,
+                310
+              ],
+              "alineacion": "mm",
+              "fuente": "Bangers.ttf",
+              "tamano": 49,
+              "color": "#fff0ce",
+              "dato": "resultados[0]"
+            },
+            {
+              "id": "resumen_2_label",
+              "texto": "Tiempo restante",
+              "punto": [
+                92,
+                376
+              ],
+              "alineacion": "lm",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 33,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "resumen_2_valor",
+              "texto": "01:25",
+              "punto": [
+                509,
+                376
+              ],
+              "alineacion": "mm",
+              "fuente": "Bangers.ttf",
+              "tamano": 49,
+              "color": "#fff0ce",
+              "dato": "resultados[1]"
+            },
+            {
+              "id": "resumen_3_label",
+              "texto": "Hojas del cuplé",
+              "punto": [
+                92,
+                442
+              ],
+              "alineacion": "lm",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 33,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "resumen_3_valor",
+              "texto": "5/5",
+              "punto": [
+                509,
+                442
+              ],
+              "alineacion": "mm",
+              "fuente": "Bangers.ttf",
+              "tamano": 49,
+              "color": "#fff0ce",
+              "dato": "resultados[2]"
+            },
+            {
+              "id": "cenital",
+              "archivo": "Sprites/02_cadiz/Botones/ancho_435x104_seleccionado.png",
+              "rect": [
+                110,
+                493,
+                435,
+                104
+              ],
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/ancho_435x104_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/ancho_435x104_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/ancho_435x104_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/ancho_435x104_desactivado.png"
+              },
+              "accion": "cenital",
+              "activo": true,
+              "foco": true,
+              "condicion": "coleccion_completa",
+              "nombre_accesible": null
+            },
+            {
+              "id": "cenital_etiqueta",
+              "texto": "Ir al cenital",
+              "punto": [
+                370,
+                543
+              ],
+              "alineacion": "mm",
+              "fuente": "SourceSansPro-Bold.ttf",
+              "tamano": 40,
+              "color": "#281d1a",
+              "dato": null
+            },
+            {
+              "id": "menu",
+              "archivo": "Sprites/02_cadiz/Botones/ancho_435x104_normal.png",
+              "rect": [
+                110,
+                608,
+                435,
+                104
+              ],
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/ancho_435x104_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/ancho_435x104_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/ancho_435x104_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/ancho_435x104_desactivado.png"
+              },
+              "accion": "menu",
+              "activo": true,
+              "foco": false,
+              "condicion": null,
+              "nombre_accesible": null
+            },
+            {
+              "id": "menu_etiqueta",
+              "texto": "Menú",
+              "punto": [
+                370,
+                656
+              ],
+              "alineacion": "mm",
+              "fuente": "SourceSansPro-Bold.ttf",
+              "tamano": 40,
+              "color": "#281d1a",
+              "dato": null
+            },
+            {
+              "id": "mapa",
+              "archivo": "Sprites/02_cadiz/Botones/mapa_435x104_normal.png",
+              "rect": [
+                110,
+                723,
+                435,
+                104
+              ],
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/mapa_435x104_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/mapa_435x104_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/mapa_435x104_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/mapa_435x104_desactivado.png"
+              },
+              "accion": "mapa",
+              "activo": true,
+              "foco": false,
+              "condicion": null,
+              "nombre_accesible": "Volver al mapa"
+            },
+            {
+              "id": "mapa_etiqueta",
+              "texto": "Volver al mapa",
+              "punto": [
+                370,
+                768
+              ],
+              "alineacion": "mm",
+              "fuente": "SourceSansPro-Bold.ttf",
+              "tamano": 40,
+              "color": "#281d1a",
+              "dato": null
+            }
+          ],
+          "revision": "V20",
+          "fuentes_fondo": [
+            "UI_GPT/work/Cadiz/Falla_victoria_Manolo_y_comparsa.png"
+          ],
+          "vista": "Vistas/02_cadiz/Victoria.jpg"
+        },
+        {
+          "pantalla": "Perdida",
+          "fondo": "Fondos/02_cadiz/derrota.jpg",
+          "elementos": [
+            {
+              "id": "guitarra",
+              "archivo": "Sprites/02_cadiz/derrota/Elenco/01_guitarra.png",
+              "rect": [
+                266,
+                711,
+                238,
+                342
+              ],
+              "origen": "Recursos/PNG_Capas_01_almeria_02_cadiz.zip · 02_cadiz/capas_png/derrota/01_prop_guitarra.png",
+              "clase": "decorado"
+            },
+            {
+              "id": "Manolo",
+              "archivo": "Sprites/02_cadiz/derrota/Elenco/02_Manolo.png",
+              "rect": [
+                219,
+                360,
+                594,
+                656
+              ],
+              "origen": "Recursos/PNG_Capas_01_almeria_02_cadiz.zip · 02_cadiz/capas_png/derrota/02_protagonista.png",
+              "clase": "personaje"
+            },
+            {
+              "id": "Componente_verde",
+              "archivo": "Sprites/02_cadiz/derrota/Elenco/03_Componente_verde.png",
+              "rect": [
+                986,
+                391,
+                268,
+                465
+              ],
+              "origen": "Personajes_GPT/Generados_Codex/02_Cadiz/Componentes_de_Manolo/Lateral_V02/Assets/CHIRIGOTA/Componentes/Sprites/Verde/componente_verde_reposo_izq.png · fotograma 3",
+              "clase": "personaje"
+            },
+            {
+              "id": "Componente_azul",
+              "archivo": "Sprites/02_cadiz/derrota/Elenco/04_Componente_azul.png",
+              "rect": [
+                1333,
+                411,
+                184,
+                411
+              ],
+              "origen": "Personajes_GPT/Generados_Codex/02_Cadiz/Componentes_de_Manolo/Lateral_V02/Assets/CHIRIGOTA/Componentes/Sprites/Azul/componente_azul_reposo_izq.png · fotograma 2",
+              "clase": "personaje"
+            },
+            {
+              "id": "velo",
+              "archivo": "Sprites/Comun/velo_resultado.png",
+              "rect": [
+                0,
+                0,
+                1920,
+                1080
+              ]
+            },
+            {
+              "id": "panel_derrota",
+              "archivo": "Sprites/02_cadiz/Perdida/panel_derrota.png",
+              "rect": [
+                66,
+                47,
+                744,
+                449
+              ]
+            },
+            {
+              "id": "juego",
+              "texto": "CHIRIGOTA",
+              "punto": [
+                111,
+                90
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 32,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "titulo",
+              "texto": "PARTIDA PERDIDA",
+              "punto": [
+                108,
+                143
+              ],
+              "alineacion": "lt",
+              "fuente": "Bangers.ttf",
+              "tamano": 95,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "causa",
+              "texto": "Llegaste tarde",
+              "punto": [
+                111,
+                275
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 47,
+              "color": "#fff0ce",
+              "dato": "causa_partida",
+              "alternativa": "Sin voz"
+            },
+            {
+              "id": "reintentar",
+              "archivo": "Sprites/02_cadiz/Botones/ancho_344x104_seleccionado.png",
+              "rect": [
+                87,
+                353,
+                344,
+                104
+              ],
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/ancho_344x104_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/ancho_344x104_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/ancho_344x104_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/ancho_344x104_desactivado.png"
+              },
+              "accion": "reintentar",
+              "activo": true,
+              "foco": true,
+              "condicion": null,
+              "nombre_accesible": null
+            },
+            {
+              "id": "reintentar_etiqueta",
+              "texto": "Reintentar",
+              "punto": [
+                302,
+                403
+              ],
+              "alineacion": "mm",
+              "fuente": "SourceSansPro-Bold.ttf",
+              "tamano": 37,
+              "color": "#281d1a",
+              "dato": null
+            },
+            {
+              "id": "menu",
+              "archivo": "Sprites/02_cadiz/Botones/ancho_344x104_normal.png",
+              "rect": [
+                445,
+                353,
+                344,
+                104
+              ],
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/ancho_344x104_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/ancho_344x104_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/ancho_344x104_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/ancho_344x104_desactivado.png"
+              },
+              "accion": "menu",
+              "activo": true,
+              "foco": false,
+              "condicion": null,
+              "nombre_accesible": null
+            },
+            {
+              "id": "menu_etiqueta",
+              "texto": "Menú",
+              "punto": [
+                660,
+                402
+              ],
+              "alineacion": "mm",
+              "fuente": "SourceSansPro-Bold.ttf",
+              "tamano": 37,
+              "color": "#281d1a",
+              "dato": null
+            }
+          ],
+          "revision": "V20",
+          "fuentes_fondo": [
+            "Recursos/PNG_Capas_01_almeria_02_cadiz.zip · 02_cadiz/capas_png/derrota/00_fondo.png"
+          ],
+          "vista": "Vistas/02_cadiz/Perdida.jpg"
+        },
+        {
+          "pantalla": "Creditos",
+          "fondo": "Fondos/02_cadiz/plaza_menu.jpg",
+          "elementos": [
+            {
+              "id": "Componente_verde",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Componente_verde.png",
+              "rect": [
+                690,
+                565,
+                255,
+                437
+              ],
+              "clase": "personaje",
+              "origen": "Personajes_GPT/Generados_Codex/02_Cadiz/Componentes_de_Manolo/Lateral_V02/Assets/CHIRIGOTA/Componentes/Sprites/Verde/componente_verde_cantar_der.png · fotograma 4"
+            },
+            {
+              "id": "Componente_azul",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Componente_azul.png",
+              "rect": [
+                1383,
+                536,
+                216,
+                447
+              ],
+              "clase": "personaje",
+              "origen": "Personajes_GPT/Generados_Codex/02_Cadiz/Componentes_de_Manolo/Lateral_V02/Assets/CHIRIGOTA/Componentes/Sprites/Azul/componente_azul_cantar_izq.png · fotograma 5"
+            },
+            {
+              "id": "Guitarrista",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Guitarrista.png",
+              "rect": [
+                1553,
+                526,
+                225,
+                493
+              ],
+              "clase": "personaje",
+              "origen": "Personajes_GPT/Generados_Codex/02_Cadiz/Componentes_de_Manolo/Lateral_V02/Assets/CHIRIGOTA/Componentes/Sprites/Guitarrista/componente_guitarra_reposo_izq.png · fotograma 2"
+            },
+            {
+              "id": "Componente_rojo",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Componente_rojo.png",
+              "rect": [
+                1703,
+                592,
+                181,
+                395
+              ],
+              "clase": "personaje",
+              "origen": "Personajes_GPT/Generados_Codex/02_Cadiz/Componentes_de_Manolo/Lateral_V02/Assets/CHIRIGOTA/Componentes/Sprites/Rojo/componente_rojo_cantar_izq.png · fotograma 3"
+            },
+            {
+              "id": "Manolo",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Manolo.png",
+              "rect": [
+                995,
+                381,
+                324,
+                670
+              ],
+              "clase": "personaje",
+              "origen": "PNG_Capas_01_almeria_02_cadiz.zip · 02_cadiz/capas_png/titulo/07_protagonista.png"
+            },
+            {
+              "id": "velo",
+              "archivo": "Sprites/Comun/velo_lateral.png",
+              "rect": [
+                0,
+                0,
+                1920,
+                1080
+              ]
+            },
+            {
+              "id": "panel_creditos",
+              "archivo": "Sprites/02_cadiz/Creditos/panel_creditos.png",
+              "rect": [
+                55,
+                67,
+                742,
+                953
+              ]
+            },
+            {
+              "id": "emblema",
+              "archivo": "Sprites/02_cadiz/Iconos/identidad.png",
+              "rect": [
+                619,
+                116,
+                117,
+                117
+              ],
+              "dato": null
+            },
+            {
+              "id": "juego",
+              "texto": "CHIRIGOTA",
+              "punto": [
+                109,
+                127
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 29,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "titulo",
+              "texto": "CRÉDITOS",
+              "punto": [
+                104,
+                184
+              ],
+              "alineacion": "lt",
+              "fuente": "Bangers.ttf",
+              "tamano": 94,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "proyecto_rol",
+              "texto": "PROYECTO",
+              "punto": [
+                111,
+                331
+              ],
+              "alineacion": "lt",
+              "fuente": "Bangers.ttf",
+              "tamano": 52,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "proyecto_valor",
+              "texto": "MAPA DE BITS",
+              "punto": [
+                111,
+                396
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 30,
+              "color": "#fff0ce",
+              "dato": "creditos.proyecto"
+            },
+            {
+              "id": "equipo_rol",
+              "texto": "DISEÑO Y DESARROLLO",
+              "punto": [
+                111,
+                448
+              ],
+              "alineacion": "lt",
+              "fuente": "Bangers.ttf",
+              "tamano": 52,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "equipo_valor",
+              "texto": "Equipo del miniproyecto",
+              "punto": [
+                111,
+                513
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 30,
+              "color": "#fff0ce",
+              "dato": "creditos.equipo"
+            },
+            {
+              "id": "arte_rol",
+              "texto": "ARTE Y RECURSOS GRÁFICOS",
+              "punto": [
+                111,
+                565
+              ],
+              "alineacion": "lt",
+              "fuente": "Bangers.ttf",
+              "tamano": 52,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "arte_valor",
+              "texto": "Kits de MAPA DE BITS",
+              "punto": [
+                111,
+                630
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 30,
+              "color": "#fff0ce",
+              "dato": "creditos.arte"
+            },
+            {
+              "id": "fuentes_rol",
+              "texto": "TIPOGRAFÍAS",
+              "punto": [
+                111,
+                682
+              ],
+              "alineacion": "lt",
+              "fuente": "Bangers.ttf",
+              "tamano": 52,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "fuentes_valor",
+              "texto": "Bangers y Source Sans Pro",
+              "punto": [
+                111,
+                747
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 30,
+              "color": "#fff0ce",
+              "dato": "creditos.fuentes"
+            },
+            {
+              "id": "volver",
+              "archivo": "Sprites/02_cadiz/Botones/ancho_316x112_seleccionado.png",
+              "rect": [
+                417,
+                855,
+                316,
+                112
+              ],
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/ancho_316x112_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/ancho_316x112_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/ancho_316x112_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/ancho_316x112_desactivado.png"
+              },
+              "accion": "volver",
+              "activo": true,
+              "foco": true,
+              "condicion": null,
+              "nombre_accesible": null
+            },
+            {
+              "id": "volver_etiqueta",
+              "texto": "Volver",
+              "punto": [
+                623,
+                909
+              ],
+              "alineacion": "mm",
+              "fuente": "SourceSansPro-Bold.ttf",
+              "tamano": 44,
+              "color": "#281d1a",
+              "dato": null
+            }
+          ]
+        },
+        {
+          "pantalla": "Menu",
+          "fondo": "Fondos/02_cadiz/plaza_menu.jpg",
+          "elementos": [
+            {
+              "id": "Componente_verde",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Componente_verde.png",
+              "rect": [
+                690,
+                565,
+                255,
+                437
+              ],
+              "clase": "personaje",
+              "origen": "Personajes_GPT/Generados_Codex/02_Cadiz/Componentes_de_Manolo/Lateral_V02/Assets/CHIRIGOTA/Componentes/Sprites/Verde/componente_verde_cantar_der.png · fotograma 4"
+            },
+            {
+              "id": "Componente_azul",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Componente_azul.png",
+              "rect": [
+                1383,
+                536,
+                216,
+                447
+              ],
+              "clase": "personaje",
+              "origen": "Personajes_GPT/Generados_Codex/02_Cadiz/Componentes_de_Manolo/Lateral_V02/Assets/CHIRIGOTA/Componentes/Sprites/Azul/componente_azul_cantar_izq.png · fotograma 5"
+            },
+            {
+              "id": "Guitarrista",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Guitarrista.png",
+              "rect": [
+                1553,
+                526,
+                225,
+                493
+              ],
+              "clase": "personaje",
+              "origen": "Personajes_GPT/Generados_Codex/02_Cadiz/Componentes_de_Manolo/Lateral_V02/Assets/CHIRIGOTA/Componentes/Sprites/Guitarrista/componente_guitarra_reposo_izq.png · fotograma 2"
+            },
+            {
+              "id": "Componente_rojo",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Componente_rojo.png",
+              "rect": [
+                1703,
+                592,
+                181,
+                395
+              ],
+              "clase": "personaje",
+              "origen": "Personajes_GPT/Generados_Codex/02_Cadiz/Componentes_de_Manolo/Lateral_V02/Assets/CHIRIGOTA/Componentes/Sprites/Rojo/componente_rojo_cantar_izq.png · fotograma 3"
+            },
+            {
+              "id": "Manolo",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Manolo.png",
+              "rect": [
+                995,
+                381,
+                324,
+                670
+              ],
+              "clase": "personaje",
+              "origen": "PNG_Capas_01_almeria_02_cadiz.zip · 02_cadiz/capas_png/titulo/07_protagonista.png"
+            },
+            {
+              "id": "velo",
+              "archivo": "Sprites/Comun/velo_lateral.png",
+              "rect": [
+                0,
+                0,
+                1920,
+                1080
+              ]
+            },
+            {
+              "id": "panel_menu",
+              "archivo": "Sprites/02_cadiz/Menu/panel_menu.png",
+              "rect": [
+                44,
+                49,
+                744,
+                982
+              ]
+            },
+            {
+              "id": "emblema",
+              "archivo": "Sprites/02_cadiz/Iconos/identidad.png",
+              "rect": [
+                624,
+                92,
+                114,
+                114
+              ],
+              "dato": null
+            },
+            {
+              "id": "marca",
+              "texto": "MAPA DE BITS",
+              "punto": [
+                103,
+                107
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 27,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "minijuego",
+              "texto": "CHIRIGOTA",
+              "punto": [
+                99,
+                164
+              ],
+              "alineacion": "lt",
+              "fuente": "Bangers.ttf",
+              "tamano": 88,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "jugar",
+              "archivo": "Sprites/02_cadiz/Botones/ancho_399x116_seleccionado.png",
+              "rect": [
+                217,
+                274,
+                399,
+                116
+              ],
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/ancho_399x116_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/ancho_399x116_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/ancho_399x116_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/ancho_399x116_desactivado.png"
+              },
+              "accion": "jugar",
+              "activo": true,
+              "foco": true,
+              "condicion": null,
+              "nombre_accesible": null
+            },
+            {
+              "id": "jugar_etiqueta",
+              "texto": "JUGAR",
+              "punto": [
+                465,
+                331
+              ],
+              "alineacion": "mm",
+              "fuente": "Bangers.ttf",
+              "tamano": 42,
+              "color": "#281d1a",
+              "dato": null
+            },
+            {
+              "id": "continuar_nivel",
+              "archivo": "Sprites/02_cadiz/Botones/ancho_399x116_normal.png",
+              "rect": [
+                217,
+                393,
+                399,
+                116
+              ],
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/ancho_399x116_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/ancho_399x116_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/ancho_399x116_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/ancho_399x116_desactivado.png"
+              },
+              "accion": "continuar_nivel",
+              "activo": true,
+              "foco": false,
+              "condicion": "partida_para_continuar",
+              "nombre_accesible": null
+            },
+            {
+              "id": "continuar_nivel_etiqueta",
+              "texto": "CONTINUAR NIVEL",
+              "punto": [
+                465,
+                449
+              ],
+              "alineacion": "mm",
+              "fuente": "Bangers.ttf",
+              "tamano": 42,
+              "color": "#281d1a",
+              "dato": null
+            },
+            {
+              "id": "cenital",
+              "archivo": "Sprites/02_cadiz/Botones/ancho_399x116_desactivado.png",
+              "rect": [
+                217,
+                512,
+                399,
+                116
+              ],
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/ancho_399x116_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/ancho_399x116_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/ancho_399x116_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/ancho_399x116_desactivado.png"
+              },
+              "accion": "cenital",
+              "activo": false,
+              "foco": false,
+              "condicion": "coleccion_completa",
+              "nombre_accesible": null
+            },
+            {
+              "id": "cenital_etiqueta",
+              "texto": "MODO CENITAL",
+              "punto": [
+                466,
+                568
+              ],
+              "alineacion": "mm",
+              "fuente": "Bangers.ttf",
+              "tamano": 42,
+              "color": "#281d1a",
+              "dato": null
+            },
+            {
+              "id": "configuracion",
+              "archivo": "Sprites/02_cadiz/Botones/ancho_399x116_normal.png",
+              "rect": [
+                217,
+                631,
+                399,
+                116
+              ],
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/ancho_399x116_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/ancho_399x116_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/ancho_399x116_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/ancho_399x116_desactivado.png"
+              },
+              "accion": "configuracion",
+              "activo": true,
+              "foco": false,
+              "condicion": null,
+              "nombre_accesible": null
+            },
+            {
+              "id": "configuracion_etiqueta",
+              "texto": "CONFIGURACIÓN",
+              "punto": [
+                463,
+                687
+              ],
+              "alineacion": "mm",
+              "fuente": "Bangers.ttf",
+              "tamano": 42,
+              "color": "#281d1a",
+              "dato": null
+            },
+            {
+              "id": "creditos",
+              "archivo": "Sprites/02_cadiz/Botones/ancho_399x116_normal.png",
+              "rect": [
+                217,
+                750,
+                399,
+                116
+              ],
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/ancho_399x116_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/ancho_399x116_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/ancho_399x116_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/ancho_399x116_desactivado.png"
+              },
+              "accion": "creditos",
+              "activo": true,
+              "foco": false,
+              "condicion": null,
+              "nombre_accesible": null
+            },
+            {
+              "id": "creditos_etiqueta",
+              "texto": "CRÉDITOS",
+              "punto": [
+                463,
+                807
+              ],
+              "alineacion": "mm",
+              "fuente": "Bangers.ttf",
+              "tamano": 42,
+              "color": "#281d1a",
+              "dato": null
+            },
+            {
+              "id": "mapa",
+              "archivo": "Sprites/02_cadiz/Menu/mapa_normal.png",
+              "rect": [
+                135,
+                875,
+                106,
+                98
+              ],
+              "estados": {
+                "normal": "Sprites/02_cadiz/Menu/mapa_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Menu/mapa_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Menu/mapa_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Menu/mapa_desactivado.png"
+              },
+              "accion": "mapa",
+              "activo": true,
+              "foco": false,
+              "nombre_accesible": "Volver al mapa"
+            },
+            {
+              "id": "insignia",
+              "archivo": "Sprites/Comun/trofeo.png",
+              "rect": [
+                260,
+                894,
+                58,
+                60
+              ],
+              "condicion": "logro_desbloqueado"
+            },
+            {
+              "id": "logro",
+              "texto": "Cuplé completo",
+              "punto": [
+                332,
+                924
+              ],
+              "alineacion": "lm",
+              "fuente": "SourceSansPro-SemiBold.ttf",
+              "tamano": 34,
+              "color": "#fff0ce",
+              "dato": "logro_desbloqueado",
+              "opcional": true
+            },
+            {
+              "id": "cerradura_cenital",
+              "archivo": "Sprites/Comun/candado.png",
+              "rect": [
+                631,
+                550,
+                40,
+                40
+              ],
+              "condicion": "coleccion_incompleta"
+            }
+          ]
+        },
+        {
+          "pantalla": "Configuracion",
+          "fondo": "Fondos/02_cadiz/plaza_menu.jpg",
+          "elementos": [
+            {
+              "id": "Componente_verde",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Componente_verde.png",
+              "rect": [
+                690,
+                565,
+                255,
+                437
+              ],
+              "clase": "personaje",
+              "origen": "Personajes_GPT/Generados_Codex/02_Cadiz/Componentes_de_Manolo/Lateral_V02/Assets/CHIRIGOTA/Componentes/Sprites/Verde/componente_verde_cantar_der.png · fotograma 4"
+            },
+            {
+              "id": "Componente_azul",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Componente_azul.png",
+              "rect": [
+                1383,
+                536,
+                216,
+                447
+              ],
+              "clase": "personaje",
+              "origen": "Personajes_GPT/Generados_Codex/02_Cadiz/Componentes_de_Manolo/Lateral_V02/Assets/CHIRIGOTA/Componentes/Sprites/Azul/componente_azul_cantar_izq.png · fotograma 5"
+            },
+            {
+              "id": "Guitarrista",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Guitarrista.png",
+              "rect": [
+                1553,
+                526,
+                225,
+                493
+              ],
+              "clase": "personaje",
+              "origen": "Personajes_GPT/Generados_Codex/02_Cadiz/Componentes_de_Manolo/Lateral_V02/Assets/CHIRIGOTA/Componentes/Sprites/Guitarrista/componente_guitarra_reposo_izq.png · fotograma 2"
+            },
+            {
+              "id": "Componente_rojo",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Componente_rojo.png",
+              "rect": [
+                1703,
+                592,
+                181,
+                395
+              ],
+              "clase": "personaje",
+              "origen": "Personajes_GPT/Generados_Codex/02_Cadiz/Componentes_de_Manolo/Lateral_V02/Assets/CHIRIGOTA/Componentes/Sprites/Rojo/componente_rojo_cantar_izq.png · fotograma 3"
+            },
+            {
+              "id": "Manolo",
+              "archivo": "Sprites/02_cadiz/Menu/Elenco/Manolo.png",
+              "rect": [
+                995,
+                381,
+                324,
+                670
+              ],
+              "clase": "personaje",
+              "origen": "PNG_Capas_01_almeria_02_cadiz.zip · 02_cadiz/capas_png/titulo/07_protagonista.png"
+            },
+            {
+              "id": "velo",
+              "archivo": "Sprites/Comun/velo_modal.png",
+              "rect": [
+                0,
+                0,
+                1920,
+                1080
+              ]
+            },
+            {
+              "id": "panel_ajustes",
+              "archivo": "Sprites/02_cadiz/Configuracion/panel_ajustes.png",
+              "rect": [
+                397,
+                67,
+                1126,
+                945
+              ]
+            },
+            {
+              "id": "emblema",
+              "archivo": "Sprites/02_cadiz/Iconos/identidad.png",
+              "rect": [
+                1347,
+                119,
+                112,
+                112
+              ],
+              "dato": null
+            },
+            {
+              "id": "juego",
+              "texto": "CHIRIGOTA",
+              "punto": [
+                463,
+                119
+              ],
+              "alineacion": "lt",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 40,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "titulo",
+              "texto": "CONFIGURACIÓN",
+              "punto": [
+                458,
+                184
+              ],
+              "alineacion": "lt",
+              "fuente": "Bangers.ttf",
+              "tamano": 81,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "musica_nombre",
+              "texto": "Música",
+              "punto": [
+                758,
+                402
+              ],
+              "alineacion": "rm",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 30,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "musica_pista",
+              "archivo": "Sprites/02_cadiz/Configuracion/slider_pista.png",
+              "rect": [
+                790,
+                393,
+                445,
+                18
+              ]
+            },
+            {
+              "id": "musica_relleno",
+              "archivo": "Sprites/02_cadiz/Configuracion/slider_relleno.png",
+              "rect": [
+                790,
+                393,
+                445,
+                18
+              ],
+              "tipo": "Slider",
+              "valor": 0.75,
+              "dato": "volumen.musica"
+            },
+            {
+              "id": "musica_tirador",
+              "archivo": "Sprites/02_cadiz/Configuracion/slider_tirador.png",
+              "rect": [
+                1106,
+                384,
+                36,
+                36
+              ]
+            },
+            {
+              "id": "musica_valor",
+              "texto": "75%",
+              "punto": [
+                1269,
+                402
+              ],
+              "alineacion": "lm",
+              "fuente": "SourceSansPro-SemiBold.ttf",
+              "tamano": 33,
+              "color": "#fff0ce",
+              "dato": "volumen.musica"
+            },
+            {
+              "id": "efectos_nombre",
+              "texto": "Efectos",
+              "punto": [
+                758,
+                470
+              ],
+              "alineacion": "rm",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 30,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "efectos_pista",
+              "archivo": "Sprites/02_cadiz/Configuracion/slider_pista.png",
+              "rect": [
+                790,
+                461,
+                445,
+                18
+              ]
+            },
+            {
+              "id": "efectos_relleno",
+              "archivo": "Sprites/02_cadiz/Configuracion/slider_relleno.png",
+              "rect": [
+                790,
+                461,
+                445,
+                18
+              ],
+              "tipo": "Slider",
+              "valor": 0.6,
+              "dato": "volumen.efectos"
+            },
+            {
+              "id": "efectos_tirador",
+              "archivo": "Sprites/02_cadiz/Configuracion/slider_tirador.png",
+              "rect": [
+                1039,
+                452,
+                36,
+                36
+              ]
+            },
+            {
+              "id": "efectos_valor",
+              "texto": "60%",
+              "punto": [
+                1269,
+                470
+              ],
+              "alineacion": "lm",
+              "fuente": "SourceSansPro-SemiBold.ttf",
+              "tamano": 33,
+              "color": "#fff0ce",
+              "dato": "volumen.efectos"
+            },
+            {
+              "id": "dificultad_titulo",
+              "texto": "Dificultad",
+              "punto": [
+                758,
+                623
+              ],
+              "alineacion": "rm",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 30,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "dificultad_facil",
+              "archivo": "Sprites/02_cadiz/Configuracion/control_normal.png",
+              "rect": [
+                790,
+                592,
+                172,
+                62
+              ],
+              "accion": "dificultad.facil",
+              "activo": false
+            },
+            {
+              "id": "dificultad_facil_texto",
+              "texto": "Fácil",
+              "punto": [
+                876,
+                623
+              ],
+              "alineacion": "mm",
+              "fuente": "SourceSansPro-SemiBold.ttf",
+              "tamano": 32,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "dificultad_normal",
+              "archivo": "Sprites/02_cadiz/Configuracion/control_activo.png",
+              "rect": [
+                979,
+                592,
+                172,
+                62
+              ],
+              "accion": "dificultad.normal",
+              "activo": true
+            },
+            {
+              "id": "dificultad_normal_texto",
+              "texto": "Normal",
+              "punto": [
+                1065,
+                623
+              ],
+              "alineacion": "mm",
+              "fuente": "SourceSansPro-SemiBold.ttf",
+              "tamano": 32,
+              "color": "#281d1a",
+              "dato": null
+            },
+            {
+              "id": "dificultad_dificil",
+              "archivo": "Sprites/02_cadiz/Configuracion/control_normal.png",
+              "rect": [
+                1168,
+                592,
+                172,
+                62
+              ],
+              "accion": "dificultad.dificil",
+              "activo": false
+            },
+            {
+              "id": "dificultad_dificil_texto",
+              "texto": "Difícil",
+              "punto": [
+                1254,
+                623
+              ],
+              "alineacion": "mm",
+              "fuente": "SourceSansPro-SemiBold.ttf",
+              "tamano": 32,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "tactil_nombre",
+              "texto": "Controles táctiles",
+              "punto": [
+                758,
+                710
+              ],
+              "alineacion": "rm",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 30,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "tactil",
+              "archivo": "Sprites/02_cadiz/Configuracion/toggle_si.png",
+              "rect": [
+                790,
+                681,
+                148,
+                58
+              ],
+              "accion": "tactil",
+              "valor": true,
+              "tipo": "Toggle",
+              "dato": "tactil",
+              "nombre_accesible": "Controles táctiles",
+              "variantes_estado": [
+                "Sprites/02_cadiz/Configuracion/toggle_no.png",
+                "Sprites/02_cadiz/Configuracion/toggle_si.png"
+              ],
+              "activa_en": null
+            },
+            {
+              "id": "tactil_valor",
+              "texto": "Sí",
+              "punto": [
+                840,
+                710
+              ],
+              "alineacion": "mm",
+              "fuente": "SourceSansPro-SemiBold.ttf",
+              "tamano": 29,
+              "color": "#281d1a",
+              "dato": "tactil"
+            },
+            {
+              "id": "pantalla_completa_nombre",
+              "texto": "Pantalla completa",
+              "punto": [
+                758,
+                785
+              ],
+              "alineacion": "rm",
+              "fuente": "SourceSansPro-Regular.ttf",
+              "tamano": 30,
+              "color": "#fff0ce",
+              "dato": null
+            },
+            {
+              "id": "pantalla_completa",
+              "archivo": "Sprites/02_cadiz/Configuracion/toggle_no.png",
+              "rect": [
+                790,
+                756,
+                148,
+                58
+              ],
+              "accion": "pantalla_completa",
+              "valor": false,
+              "tipo": "Toggle",
+              "dato": "pantalla_completa",
+              "nombre_accesible": "Pantalla completa",
+              "variantes_estado": [
+                "Sprites/02_cadiz/Configuracion/toggle_no.png",
+                "Sprites/02_cadiz/Configuracion/toggle_si.png"
+              ],
+              "activa_en": "PC y web"
+            },
+            {
+              "id": "pantalla_completa_valor",
+              "texto": "No",
+              "punto": [
+                888,
+                783
+              ],
+              "alineacion": "mm",
+              "fuente": "SourceSansPro-SemiBold.ttf",
+              "tamano": 29,
+              "color": "#fff0ce",
+              "dato": "pantalla_completa"
+            },
+            {
+              "id": "volver",
+              "archivo": "Sprites/02_cadiz/Botones/ancho_316x112_normal.png",
+              "rect": [
+                1145,
+                862,
+                316,
+                112
+              ],
+              "estados": {
+                "normal": "Sprites/02_cadiz/Botones/ancho_316x112_normal.png",
+                "seleccionado": "Sprites/02_cadiz/Botones/ancho_316x112_seleccionado.png",
+                "pulsado": "Sprites/02_cadiz/Botones/ancho_316x112_pulsado.png",
+                "desactivado": "Sprites/02_cadiz/Botones/ancho_316x112_desactivado.png"
+              },
+              "accion": "volver",
+              "activo": true,
+              "foco": false,
+              "condicion": null,
+              "nombre_accesible": null
+            },
+            {
+              "id": "volver_etiqueta",
+              "texto": "Volver",
+              "punto": [
+                1351,
+                916
+              ],
+              "alineacion": "mm",
+              "fuente": "SourceSansPro-Bold.ttf",
+              "tamano": 44,
+              "color": "#281d1a",
+              "dato": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
